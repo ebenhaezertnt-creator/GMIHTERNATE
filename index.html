@@ -1352,4 +1352,24 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 @media(max-width:600px){.gmih-main-slides{height:clamp(190px,62vw,340px)!important}.gmih-main-slide img{object-fit:contain!important}}
 </style>
 
+
+<style id="gmih-slideshow-stretch-canvas">
+/* Foto slideshow memenuhi seluruh canvas */
+.gmih-main-slider{width:100%!important;overflow:hidden!important}
+.gmih-main-slides{width:100%!important;overflow:hidden!important}
+.gmih-main-slide{width:100%!important;height:100%!important;overflow:hidden!important}
+.gmih-main-slide img{
+ display:block!important;
+ width:100%!important;
+ height:100%!important;
+ max-height:none!important;
+ min-height:0!important;
+ object-fit:fill!important;
+ object-position:center!important;
+}
+@media(max-width:1000px){
+ .gmih-main-slide img{width:100%!important;height:100%!important;object-fit:fill!important}
+}
+</style>
+
 </body></html>
