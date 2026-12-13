@@ -732,6 +732,14 @@ section{scroll-margin-top:82px}
 </article></div>
 </section>
 </main>
+<section aria-label="GMIH Eben Haezer Ternate" class="scenic-banner gmih-bottom-restored">
+<div class="scenic-overlay">
+<span class="eyebrow">GMIH EBEN HAEZER TERNATE</span>
+<h2>GMIH Eben Haezer<br/><em>Ternate</em></h2>
+<p>Menjadi Gereja yang utuh, mandiri dan missioner.</p>
+<div class="scenic-actions"><a class="btn" href="#tentang">Tentang Gereja</a><span class="scenic-credit">Bertumbuh dalam iman, melayani dalam kasih.</span></div>
+</div>
+</section>
 <footer><div class="container footer-in"><span>© <span id="year"></span> GMIH Eben Haezer Ternate</span><span>“Menjadi Gereja yang Utuh, Mandiri dan Misioner.”</span><span class="social-links"><a href="https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F61573176655402%2F%3Flocale%3Did_ID" rel="noopener" target="_blank">Facebook</a> · <a href="https://www.instagram.com/explore/locations/889777051179222/gmih-eben-haezer-ternate/" rel="noopener" target="_blank">Instagram</a></span></div></footer>
 <!-- Floating Ebenhaezer AI Chat -->
 <div aria-hidden="true" class="ai-widget" id="aiWidget">
@@ -1049,7 +1057,7 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
  window.addEventListener("pageshow",loadMedia);
 })();
 </script>
-<script src="script.js?v=20261213-5"></script>
+<script src="script.js?v=20261213-6"></script>
 <script>
 /* ===== BACK OFFICE LIVE LAYOUT ENGINE ===== */
 (function(){
@@ -1250,34 +1258,15 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 </script>
 
 
-<style id="gmih-christmas-snow">
-/* Hujan salju Natal — lapisan dekoratif, tidak menghalangi interaksi */
-body:before,body:after{
- content:"";position:fixed;inset:-12vh 0 0;pointer-events:none;z-index:9000;
- background-repeat:repeat;will-change:transform;
+<style id="gmih-bottom-original-style">
+.scenic-banner.gmih-bottom-restored{
+ background-image:linear-gradient(90deg,rgba(4,48,94,.82),rgba(4,73,130,.45),rgba(4,73,130,.18)),url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Pemandangan_Ternate_dari_Tidore.jpg/1280px-Pemandangan_Ternate_dari_Tidore.jpg')!important;
+ background-size:cover!important;background-position:center 58%!important;
+ border:0!important;
 }
-body:before{
- opacity:.78;
- background-image:
- radial-gradient(3px 3px at 18px 28px,#fff 97%,transparent),
- radial-gradient(2px 2px at 78px 104px,rgba(255,255,255,.95) 97%,transparent),
- radial-gradient(4px 4px at 144px 58px,rgba(255,255,255,.9) 97%,transparent),
- radial-gradient(2px 2px at 208px 158px,rgba(255,255,255,.92) 97%,transparent),
- radial-gradient(2.5px 2.5px at 250px 18px,rgba(255,255,255,.85) 97%,transparent);
- background-size:270px 220px;
- animation:gmihChristmasSnow 13s linear infinite;
-}
-body:after{
- opacity:.48;
- background-image:
- radial-gradient(4px 4px at 42px 72px,rgba(255,255,255,.95) 97%,transparent),
- radial-gradient(2px 2px at 120px 22px,rgba(255,255,255,.9) 97%,transparent),
- radial-gradient(3px 3px at 188px 142px,rgba(255,255,255,.9) 97%,transparent);
- background-size:230px 190px;
- animation:gmihChristmasSnowDrift 19s linear infinite;
-}
-@keyframes gmihChristmasSnow{from{transform:translate3d(0,-10vh,0)}to{transform:translate3d(42px,110vh,0)}}
-@keyframes gmihChristmasSnowDrift{from{transform:translate3d(0,-12vh,0)}to{transform:translate3d(-48px,112vh,0)}}
-@media(prefers-reduced-motion:reduce){body:before,body:after{animation:none}}
+.gmih-bottom-restored .scenic-overlay h2,
+.gmih-bottom-restored .scenic-overlay p{color:#fff!important}
+.gmih-bottom-restored .scenic-overlay .eyebrow{color:#bde7ff!important}
+.gmih-bottom-restored .scenic-credit{color:#fff!important}
 </style>
 </body></html>
