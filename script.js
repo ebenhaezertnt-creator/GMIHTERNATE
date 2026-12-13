@@ -38,26 +38,7 @@ document.querySelector('.menu-btn')?.addEventListener('click',()=>document.query
   document.querySelector('.slide-arrow.prev')?.addEventListener('click',()=>{showSlide(si-1);restart()}); document.querySelector('.slide-arrow.next')?.addEventListener('click',()=>{showSlide(si+1);restart()});
   function restart(){clearInterval(timer);timer=setInterval(()=>showSlide(si+1),6000)} showSlide(0);restart();
 
-  // ===== Pemutar lagu YouTube =====
-  const worshipYouTube=document.getElementById('worshipYouTube');
-  let songPlaying=false;
-  function ytCommand(func){
-    if(!worshipYouTube?.contentWindow)return;
-    worshipYouTube.contentWindow.postMessage(JSON.stringify({event:'command',func,args:[]}), '*');
-  }
-  function setMusicButtons(){
-    document.querySelectorAll('#musicToggle,#musicFab').forEach(b=>{
-      b.classList.toggle('playing',songPlaying);
-      if(b.id==='musicToggle') b.textContent=songPlaying?'⏸ Jeda Lagu':'▶ Putar Lagu';
-      b.setAttribute('aria-label',songPlaying?'Jeda lagu':'Putar lagu');
-    });
-  }
-  function startSong(){ytCommand('playVideo');songPlaying=true;setMusicButtons();}
-  function pauseSong(){ytCommand('pauseVideo');songPlaying=false;setMusicButtons();}
-  document.getElementById('musicToggle')?.addEventListener('click',()=>songPlaying?pauseSong():startSong());
-  document.getElementById('musicFab')?.addEventListener('click',()=>songPlaying?pauseSong():startSong());
-  // Autoplay dicoba setelah iframe siap; Chrome/Android dapat tetap memblokir autoplay bersuara.
-  window.addEventListener('load',()=>setTimeout(startSong,1200),{once:true});
+  // Pemutar YouTube lama dihapus; pemutar musik aktif menggunakan audio lokal di halaman.
 
   // DOM chatbot — deklarasi eksplisit agar tombol Buka Chatbot dan FAB bekerja di Android/Chrome.
   const widget=document.getElementById('aiWidget');
@@ -73,7 +54,6 @@ document.querySelector('.menu-btn')?.addEventListener('click',()=>document.query
     {keys:['yohanes 3:16','yohanes 3 16'],ans:'Yohanes 3:16 menjelaskan kasih Allah kepada dunia dan keselamatan melalui Anak-Nya. Jika Anda ingin membaca teks ayat dan konteks lengkapnya, buka Alkitab SABDA dari menu Alkitab.'},
     {keys:['mazmur 23','mazmur dua puluh tiga'],ans:'Mazmur 23 menggambarkan TUHAN sebagai Gembala yang memelihara, menuntun, menyertai, dan memberi rasa aman kepada umat-Nya.'},
     {keys:['buah roh','galatia 5:22','galatia 5 22'],ans:'Buah Roh dalam Galatia 5:22–23 mencakup kasih, sukacita, damai sejahtera, kesabaran, kemurahan, kebaikan, kesetiaan, kelemahlembutan, dan penguasaan diri.'},
-    {keys:['lagu','musik','rohani','apa yang dapat memisahkanku','tak satupun'],ans:'Lagu rohani pilihan website adalah “Apa yang Dapat Memisahkanku dari Kasih-Mu Tuhan — Tak Satupun”. Pemutar lagu menggunakan video YouTube “Tak Satupun” — Herlin Pirena. Autoplay bersuara tetap dapat diblokir browser; tekan Putar Lagu jika perlu.'},
     {keys:['alamat','lokasi','dimana','di mana'],ans:'GMIH Eben Haezer Ternate berada di Jl. Arnold Mononutu No. 10, Tanah Raja, Ternate Tengah, Kota Ternate, Maluku Utara.'},
     {keys:['sekretariat','telepon','nomor','hubungi','kontak'],ans:'Sekretariat: 0813 6988 9893. Kontak Pdt.: 0813 5662 9868.'},
     {keys:['pelayanan','komisi','bidang','melayani'],ans:'Pelayanan jemaat mencakup ibadah, pembinaan iman, persekutuan, pelayanan anak/remaja/pemuda, musik/kantoria, kunjungan dan kesaksian.'},
@@ -81,8 +61,6 @@ document.querySelector('.menu-btn')?.addEventListener('click',()=>document.query
     {keys:['doa','berdoa'],ans:'Halaman Doa Kristen tersedia melalui menu Doa Kristen dan berisi doa-doa untuk kehidupan rohani.'},
     {keys:['alkitab','ayat','firman'],ans:'Website menyediakan tautan Alkitab SABDA untuk membaca dan mencari ayat secara online, serta Ayat Hafalan Setiap Hari.'},
     {keys:['qris','persembahan','donasi'],ans:'Informasi QRIS persembahan tersedia di website. Sebelum transaksi, pastikan nama penerima sesuai informasi gereja.'},
-    {keys:['youtube','video'],ans:'YouTube GMIH Eben Haezer Ternate: @gmihebenhaezerternate3440. Website juga memuat dokumentasi video dan kegiatan.'},
-    {keys:['facebook','instagram','sosial','media sosial'],ans:'Facebook, Instagram, dan YouTube GMIH Eben Haezer Ternate tersedia pada bagian tautan sosial website.'},
     {keys:['pendeta','pastor','pdt','yofter','adewenti'],ans:'Pendeta yang ditampilkan di website: Pdt. Yofter N. Taliwunan, S.Si Teol. dan Pdt. Adewenti Min Radja, M.Th.'},
     {keys:['tema','visi','misi','missioner'],ans:'Tema utama jemaat: “Menjadi Gereja yang Utuh, Mandiri dan Misioner”.'},
     {keys:['rakerta'],ans:'Website mencatat “Segera hadir: Rakerta Remaja”. Untuk tanggal terbaru, hubungi sekretariat atau cek pengumuman jemaat.'},
