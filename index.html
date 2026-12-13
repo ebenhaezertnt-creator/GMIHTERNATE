@@ -538,6 +538,41 @@ section,.panel,.quick,.bible-card{margin-top:0!important;margin-bottom:var(--den
 })();
 </script>
 
+<style id="gmih-christmas-bottom-fix">
+/* Perbaikan banner Natal: aturan berada di index.html karena halaman tidak memuat style.css */
+.scenic-banner.gmih-christmas-bottom{
+  min-height:390px!important;
+  background-image:
+    linear-gradient(90deg,rgba(255,250,239,.14) 0%,rgba(255,250,239,.02) 60%,rgba(255,250,239,.06) 100%),
+    url("https://peacepresbyterianchurch.org/images/sanctuary_at_christmas.jpeg")!important;
+  background-size:cover!important;
+  background-position:center 48%!important;
+  border-top:4px solid #d8ad59!important;
+  border-bottom:4px solid #d8ad59!important;
+}
+.scenic-banner.gmih-christmas-bottom:after{
+  background:linear-gradient(transparent,rgba(100,20,18,.20))!important;
+}
+.scenic-banner.gmih-christmas-bottom .scenic-overlay{
+  background:rgba(104,13,22,.62)!important;
+  border:1px solid rgba(255,231,177,.8)!important;
+  border-radius:22px!important;
+  padding:28px 32px!important;
+  max-width:590px!important;
+  box-shadow:0 12px 34px rgba(71,15,13,.20)!important;
+}
+.scenic-banner.gmih-christmas-bottom .scenic-overlay h2,
+.scenic-banner.gmih-christmas-bottom .scenic-overlay p{
+  color:#fffaf0!important;
+}
+.scenic-banner.gmih-christmas-bottom .scenic-overlay .eyebrow{
+  color:#ffe3a0!important;
+}
+@media(max-width:700px){
+ .scenic-banner.gmih-christmas-bottom{min-height:330px!important;background-position:center!important}
+ .scenic-banner.gmih-christmas-bottom .scenic-overlay{padding:22px 18px!important;width:calc(100% - 32px)!important}
+}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="container topbar-in"><div>Gereja Masehi Injili di Halmahera</div><div>Ternate · Maluku Utara</div></div></header>
