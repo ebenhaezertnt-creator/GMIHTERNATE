@@ -1098,7 +1098,22 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 #gmihAudioControl button{border:0;background:#fff;color:#0b4f91;width:30px;height:30px;border-radius:50%;font-size:14px;cursor:pointer}
 #gmihAudioControl span{white-space:nowrap}
 @media(max-width:600px){#gmihAudioControl{left:8px;bottom:8px}}
-.christmas-banner{width:100%;margin:0 0 22px;overflow:hidden;border-radius:18px;background:#071d38;line-height:0}.christmas-banner img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}@media(max-width:600px){.christmas-banner{margin-bottom:16px;border-radius:12px}.christmas-banner img{width:100%;height:auto}}
+.christmas-banner{width:100%;margin:0 0 12px;overflow:hidden;border-radius:0;background:#071d38;line-height:0}
+.christmas-banner img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;object-position:center;image-rendering:auto}
+@media(min-width:1001px){
+ .christmas-banner{position:relative;width:100vw;left:50%;margin-left:-50vw;margin-right:0;margin-top:0;margin-bottom:12px;border-radius:0}
+ .christmas-banner img{width:100%;height:clamp(180px,21vw,300px);object-fit:cover;object-position:center}
+ main{padding-top:0!important;padding-bottom:8px!important}
+ .hero,.hero-section{min-height:0!important;margin-top:0!important;margin-bottom:8px!important;padding-top:0!important;padding-bottom:0!important}
+ .hero-main{height:clamp(280px,25vw,360px)!important}
+ .hero>.side-stack{height:auto!important;min-height:0!important;gap:8px!important}
+ .content-grid{align-items:start!important;gap:12px!important}
+ .content-grid>div,.content-grid>aside{align-content:start!important;gap:10px!important}
+ .content-grid>div>section,.content-grid>aside>section{margin-top:0!important;margin-bottom:0!important}
+ .communion-headline{margin:8px 0 10px!important}
+}
+@media(max-width:1000px){.christmas-banner{margin:0 0 10px;border-radius:0}.christmas-banner img{width:100%;height:auto;object-fit:contain}}
+@media(max-width:600px){.christmas-banner{margin-bottom:8px;border-radius:0}.christmas-banner img{width:100%;height:auto}}
 </style>
 <audio id="gmihBackgroundMusic" data-media-slot="background_music" preload="auto" loop playsinline src="Peaceful%20Rest.mp3"></audio>
 <div id="gmihAudioControl" aria-label="Kontrol musik instrumental">
