@@ -1305,4 +1305,40 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 })();
 </script>
 
+
+<style id="gmih-roaming-santa-style">
+#gmih-roaming-santa{position:fixed;left:0;top:0;z-index:9988;pointer-events:none;user-select:none;font-family:system-ui,sans-serif;font-size:clamp(27px,3.4vw,38px);line-height:1;filter:drop-shadow(0 2px 3px rgba(0,0,0,.28));will-change:transform;transition:transform 3.8s cubic-bezier(.45,.05,.55,.95);animation:gmihSantaStep .48s ease-in-out infinite alternate}
+@keyframes gmihSantaStep{from{margin-top:-2px}to{margin-top:3px}}
+@media(prefers-reduced-motion:reduce){#gmih-roaming-santa{display:none!important}}
+</style>
+<script id="gmih-roaming-santa">
+(function(){
+ if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ if(document.getElementById('gmih-roaming-santa'))return;
+ const santa=document.createElement('div');
+ santa.id='gmih-roaming-santa';santa.setAttribute('aria-hidden','true');
+ santa.textContent='🎅';document.body.appendChild(santa);
+ let x=18,y=90,timer=null;
+ function move(){
+  if(document.hidden)return;
+  const size=santa.getBoundingClientRect();
+  const maxX=Math.max(8,window.innerWidth-size.width-8);
+  const maxY=Math.max(8,window.innerHeight-size.height-12);
+  const nx=8+Math.random()*Math.max(1,maxX-8);
+  const ny=70+Math.random()*Math.max(1,maxY-70);
+  const flip=nx<x?'1':'-1';
+  const duration=2.8+Math.random()*2.4;
+  santa.style.transitionDuration=duration+'s';
+  santa.style.transform='translate3d('+nx+'px,'+ny+'px,0) scaleX('+flip+')';
+  x=nx;y=ny;
+  timer=setTimeout(move,Math.round((duration+1.2+Math.random()*1.8)*1000));
+ }
+ function start(){if(timer)clearTimeout(timer);timer=setTimeout(move,700);}
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){if(timer)clearTimeout(timer);timer=null;}else start();});
+ window.addEventListener('resize',()=>{santa.style.transitionDuration='.4s';x=Math.min(x,Math.max(8,window.innerWidth-48));y=Math.min(y,Math.max(70,window.innerHeight-55));santa.style.transform='translate3d('+x+'px,'+y+'px,0)';});
+ santa.style.transform='translate3d('+x+'px,'+y+'px,0)';
+ start();
+})();
+</script>
+
 </body></html>
