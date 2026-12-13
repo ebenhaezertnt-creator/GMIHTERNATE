@@ -215,9 +215,31 @@ body{background:#fffaf5!important;color:#382323}
 .dev-full{background:#fff5e9!important}
 .news article{border-color:#ead9c5!important}
 .contact a,footer a{color:#f1d18a!important}
+
+
+/* Banner bawah: foto Natal gereja yang lebih cerah dan hangat */
 .scenic-banner{
- background-image:linear-gradient(90deg,rgba(73,5,12,.88),rgba(117,13,20,.58),rgba(117,13,20,.18)),url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Pemandangan_Ternate_dari_Tidore.jpg/1280px-Pemandangan_Ternate_dari_Tidore.jpg')!important
+ background-image:
+  linear-gradient(90deg,rgba(92,8,15,.56) 0%,rgba(120,20,24,.30) 48%,rgba(255,226,168,.08) 100%),
+  url('https://stjohncantiuschurch.org/wp-content/uploads/2024/01/DSC2944-HDR-Pano-min-scaled.jpg')!important;
+ background-position:center 52%!important;
+ background-size:cover!important;
+ border-top:3px solid #e4c477!important;
+ border-bottom:3px solid #e4c477!important;
 }
+.scenic-overlay{
+ text-shadow:0 2px 12px rgba(63,7,10,.45);
+}
+.scenic-overlay h2,.scenic-overlay p{
+ color:#fffaf0!important;
+}
+.scenic-overlay .eyebrow{
+ color:#ffe3a0!important;
+}
+@media(max-width:700px){
+ .scenic-banner{background-position:center!important}
+}
+
 footer{background:linear-gradient(90deg,#59070d,#9d111b)!important;color:#fff5e8!important;border-top:2px solid #d7ad55}
 .pastor-card>div{background:linear-gradient(180deg,#fffdf9,#fff2e5)!important}
 
