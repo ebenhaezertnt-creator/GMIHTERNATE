@@ -1341,4 +1341,15 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 })();
 </script>
 
+
+<style id="gmih-slideshow-full-photo">
+/* Tampilkan seluruh foto slideshow tanpa memotong bagian gambar */
+.gmih-main-slider{height:auto!important;min-height:0!important;background:#073d78!important}
+.gmih-main-slides{height:clamp(220px,42vw,560px)!important;min-height:0!important;aspect-ratio:auto!important}
+.gmih-main-slide{inset:0!important;align-items:center!important;justify-content:center!important;background:#073d78!important;overflow:hidden!important}
+.gmih-main-slide img{display:block!important;width:100%!important;height:100%!important;max-height:none!important;min-height:0!important;object-fit:contain!important;object-position:center center!important;background:#073d78!important}
+@media(max-width:1000px){.gmih-main-slides{height:clamp(210px,55vw,430px)!important}}
+@media(max-width:600px){.gmih-main-slides{height:clamp(190px,62vw,340px)!important}.gmih-main-slide img{object-fit:contain!important}}
+</style>
+
 </body></html>
