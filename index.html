@@ -578,6 +578,70 @@ section,.panel,.quick,.bible-card{margin-top:0!important;margin-bottom:var(--den
  .scenic-banner.gmih-christmas-bottom .scenic-overlay{padding:22px 18px!important;width:calc(100% - 32px)!important}
 }
 </style>
+
+<style id="gmih-tight-layout-final">
+/* Tata letak lebih rapat: hilangkan ruang kosong tanpa menghapus isi */
+html{scroll-padding-top:82px}
+main{padding-top:4px!important;padding-bottom:8px!important}
+.container{margin-top:0!important;margin-bottom:0!important}
+section{scroll-margin-top:82px}
+.panel,.quick,.bible-card{margin-top:0!important;margin-bottom:10px!important}
+.panel{padding:14px!important}
+.panel-head{margin-bottom:8px!important}
+.content-grid{align-items:start!important;gap:12px!important}
+.content-grid>div,.content-grid>aside{min-width:0}
+.content-grid>div>section,.content-grid>aside>section{margin-bottom:10px!important}
+.hero{min-height:0!important;align-items:start!important;margin-bottom:10px!important}
+.hero-main{min-height:0!important}
+.hero>.side-stack{height:auto!important;min-height:0!important;align-self:start!important}
+.top-memory{margin:0!important}
+.memory-verse-card{padding:12px!important}
+.shortcuts{margin:8px 0 10px!important;gap:8px!important}
+.communion-headline{margin:8px 0 10px!important}
+.gmih-main-slider,.gmih-main-slides{min-height:0!important}
+.gmih-main-slide img{min-height:0!important;max-height:340px!important;object-fit:cover!important}
+.gallery-new,.news-new,.jesus-grid,.schedule-grid,.source-gallery-grid,.right-photo-grid{gap:8px!important}
+.gallery-card,.news-card,.jesus-card,.schedule-card,.pastor-card{margin:0!important}
+.gallery-card img,.source-gallery-card img{max-height:220px}
+.footer-in{padding-top:10px!important;padding-bottom:10px!important}
+@media(min-width:1001px){
+ main{max-width:1540px!important}
+ .container{width:min(1500px,calc(100% - 36px))!important}
+ .hero,.hero-section{min-height:0!important}
+ .hero{grid-template-columns:minmax(0,2fr) minmax(280px,1fr)!important;gap:12px!important}
+ .hero-main{height:clamp(280px,25vw,360px)!important}
+ .hero>.side-stack{height:auto!important;min-height:0!important;display:flex!important;flex-direction:column!important;gap:8px!important}
+ .content-grid{grid-template-columns:minmax(0,2fr) minmax(280px,1fr)!important;gap:12px!important;align-items:start!important}
+ .content-grid>div,.content-grid>aside{display:grid!important;align-content:start!important;gap:10px!important}
+ .content-grid>div>section,.content-grid>aside>section{margin:0!important}
+ .panel{padding:12px!important}
+ .panel-head{margin-bottom:6px!important}
+ .shortcuts>a,.shortcuts>button{min-height:58px!important;padding:7px!important}
+ .pastor-card img{max-height:300px!important}
+}
+@media(max-width:1000px){
+ .hero{min-height:0!important}
+ .hero-main{height:260px!important}
+ .hero>.side-stack{height:auto!important;min-height:0!important}
+ .content-grid{display:block!important}
+ .content-grid>div,.content-grid>aside{display:block!important}
+ .content-grid>div>section,.content-grid>aside>section{margin-bottom:10px!important}
+ .panel{padding:12px!important}
+ .panel-head{margin-bottom:6px!important}
+ .shortcuts>a,.shortcuts>button{min-height:54px!important}
+ .gmih-main-slide img{max-height:250px!important}
+}
+@media(max-width:600px){
+ main{padding-top:2px!important}
+ .hero-main{height:220px!important}
+ .panel{padding:11px!important;margin-bottom:8px!important}
+ .shortcuts{margin:6px 0 8px!important}
+ .communion-headline{margin:6px 0 8px!important}
+ .gmih-main-slide img{max-height:190px!important}
+ .memory-verse-card{gap:10px!important;padding:10px!important}
+}
+</style>
+
 </head>
 <body>
 <header class="topbar"><div class="container topbar-in"><div>Gereja Masehi Injili di Halmahera</div><div>Ternate · Maluku Utara</div></div></header>
