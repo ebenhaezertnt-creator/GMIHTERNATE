@@ -1142,6 +1142,25 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 
 
 <script>
+<script id="gmih-remove-video-links">
+/* Hapus tautan channel/video YouTube, termasuk tautan yang dimuat dinamis dari pengaturan sosial. */
+(function(){
+  const isVideoLink = a => /(^|\.)youtube\.com$|(^|\.)youtu\.be$|youtube-nocookie\.com$/i.test((()=>{try{return new URL(a.href,location.href).hostname}catch(e){return ''}})());
+  function clean(){
+    document.querySelectorAll('a[href]').forEach(a=>{
+      if(!isVideoLink(a))return;
+      const holder=a.closest('.social-links, .social-link, .social-item, [data-social-link], li')||a;
+      if(holder&&holder!==a&&holder.children.length<=3)holder.remove();else a.remove();
+    });
+    document.querySelectorAll('iframe[src], iframe[data-src]').forEach(f=>{
+      const src=(f.getAttribute('src')||'')+' '+(f.getAttribute('data-src')||'');
+      if(/youtube\.com|youtu\.be|youtube-nocookie/i.test(src))f.remove();
+    });
+  }
+  clean();
+  new MutationObserver(clean).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['href','src','data-src']});
+})();
+</script>
 <!-- GMIH PWA INSTALL ENGINE v2026-10-05 -->
 (function(){
   let deferredPrompt=null;
