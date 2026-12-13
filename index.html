@@ -1372,4 +1372,47 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 }
 </style>
 
+
+<style id="gmih-christmas-banner-full-bleed">
+/* Banner Natal full-bleed: dari tepi kiri sampai tepi kanan viewport */
+#beranda > .christmas-banner{
+  position:relative!important;
+  left:50%!important;
+  width:100vw!important;
+  max-width:100vw!important;
+  margin-left:-50vw!important;
+  margin-right:-50vw!important;
+  margin-top:0!important;
+  margin-bottom:12px!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  overflow:hidden!important;
+  box-sizing:border-box!important;
+  line-height:0!important;
+}
+#beranda > .christmas-banner > img{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  height:auto!important;
+  margin:0!important;
+  border:0!important;
+  border-radius:0!important;
+  object-fit:cover!important;
+  object-position:center!important;
+}
+@media(min-width:1001px){
+  #beranda > .christmas-banner > img{
+    height:clamp(180px,21vw,300px)!important;
+  }
+}
+@media(max-width:1000px){
+  #beranda > .christmas-banner > img{
+    height:auto!important;
+    object-fit:cover!important;
+  }
+}
+</style>
+
 </body></html>
