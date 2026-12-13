@@ -991,7 +991,7 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
       el.style.backgroundImage="linear-gradient(90deg,rgba(4,48,94,.82),rgba(4,73,130,.45),rgba(4,73,130,.18)),url('"+x.image_url.replace(/'/g,"%27")+"')";
      });
     }else{
-     document.querySelectorAll('[data-media-slot="'+CSS.escape(x.slot_key)+'"]').forEach(el=>{el.src=x.image_url;});
+     document.querySelectorAll('[data-media-slot="'+CSS.escape(x.slot_key)+'"]').forEach(el=>{el.src=x.image_url;if(el.tagName==="AUDIO")el.load();});
     }
    });
   }catch(e){console.warn("Media manager:",e);}
@@ -1049,7 +1049,7 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 #gmihAudioControl span{white-space:nowrap}
 @media(max-width:600px){#gmihAudioControl{left:8px;bottom:8px}}
 </style>
-<audio id="gmihBackgroundMusic" preload="auto" loop playsinline src="Peaceful%20Rest.mp3"></audio>
+<audio id="gmihBackgroundMusic" data-media-slot="background_music" preload="auto" loop playsinline src="Peaceful%20Rest.mp3"></audio>
 <div id="gmihAudioControl" aria-label="Kontrol musik instrumental">
   <button id="gmihAudioToggle" type="button" aria-label="Putar musik">▶</button>
   <span id="gmihAudioLabel">Musik</span>
