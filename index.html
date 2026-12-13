@@ -1442,4 +1442,36 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 }
 </style>
 
+
+<style id="gmih-desktop-slideshow-crop-zoom">
+/* Desktop: foto memenuhi canvas dengan crop dan zoom agar orang tampak lebih besar */
+@media(min-width:1001px){
+  .gmih-main-slider{
+    width:100%!important;
+    overflow:hidden!important;
+  }
+  .gmih-main-slides{
+    height:clamp(360px,34vw,520px)!important;
+    min-height:360px!important;
+    aspect-ratio:auto!important;
+    overflow:hidden!important;
+  }
+  .gmih-main-slide{
+    inset:0!important;
+    overflow:hidden!important;
+  }
+  .gmih-main-slide img{
+    display:block!important;
+    width:100%!important;
+    height:100%!important;
+    max-height:none!important;
+    min-height:0!important;
+    object-fit:cover!important;
+    object-position:center 42%!important;
+    transform:scale(1.14)!important;
+    transform-origin:center center!important;
+  }
+}
+</style>
+
 </body></html>
