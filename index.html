@@ -1415,4 +1415,31 @@ function escapeHtml(v){return String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","
 }
 </style>
 
+
+<style id="gmih-christmas-banner-desktop-edge">
+@media(min-width:1001px){
+  html,body{overflow-x:hidden!important}
+  #beranda > .christmas-banner{
+    position:relative!important;
+    left:calc(50% - 50vw)!important;
+    right:auto!important;
+    width:100vw!important;
+    max-width:none!important;
+    margin-left:0!important;
+    margin-right:0!important;
+    padding:0!important;
+    border-radius:0!important;
+    box-sizing:border-box!important;
+  }
+  #beranda > .christmas-banner > img{
+    display:block!important;
+    width:100vw!important;
+    max-width:none!important;
+    height:clamp(180px,21vw,300px)!important;
+    object-fit:cover!important;
+    object-position:center!important;
+  }
+}
+</style>
+
 </body></html>
